@@ -3,4 +3,4 @@
 # Core Reflection
 # Extensions
 
-[quickstart][https://github.com/TheNitesWhoSay/RareCpp/wiki/Quick-Start]
+[quickstart]: https://github.com/TheNitesWhoSay/RareCpp/wiki/Quick-Start
