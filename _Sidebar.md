@@ -2,7 +2,7 @@
   * [Overview](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.0.-Overview)
     * [Quick Start](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.1.-Overview:-Quick-Start)
     * [How To...](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.2.-Overview:-How-To...)
-    * [Features](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.3.-Overview:-Features)
+    * [Features & Limitations](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.3.-Overview:-Features-&-Limitations)
   * [Reflection](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.0.-Reflection)
     * [REFLECT Macro](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.1.-Reflection:-REFLECT-Macro)
     * [Reflect Object](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.2.-Reflection:-Reflect-Object)
