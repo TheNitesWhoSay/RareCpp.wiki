@@ -13,5 +13,5 @@
     * [ExtendedTypeSupport](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.2.-RareTs:-ExtendedTypeSupport)
     * [Reflection](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.3.-RareTs:-Reflection)
   * [RareBuilder](https://github.com/TheNitesWhoSay/RareCpp/wiki/4.0.-RareBuilder)
-  * [RareObjectMapper](https://github.com/TheNitesWhoSay/RareCpp/wiki/5.0.-RareObjectMapper)
+  * [RareMapper](https://github.com/TheNitesWhoSay/RareCpp/wiki/5.0.-RareMapper)
   * [RareJson](https://github.com/TheNitesWhoSay/RareCpp/wiki/6.0.-RareJson)
