@@ -8,7 +8,7 @@
     * [Reflect Object](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.2.-Reflection:-Reflect-Object)
     * [Notes](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.3.-Reflection:-Notes)
     * [Adaptive Structures](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.4.-Reflection:-Adaptive-Structures)
-  * [RareTs - Detail Documentation](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.0.-RareTs)
+  * [RareTs](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.0.-RareTs)
     * [Generic Macros](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.1.-RareTs:-Generic-Macros)
     * [ExtendedTypeSupport](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.2.-RareTs:-ExtendedTypeSupport)
     * [Reflection](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.3.-RareTs:-Reflection)
