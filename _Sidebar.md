@@ -6,7 +6,7 @@
     * [Design Decisions](https://github.com/TheNitesWhoSay/RareCpp/wiki/1.4.-Design-Decisions)
   * [Reflection](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.0.-Reflection)
     * [REFLECT Macro](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.1.-Reflection:-REFLECT-Macro)
-    * [Reflection Interfaces](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.2.-Reflection:-Reflect-Object)
+    * [Reflection Interfaces](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.2.-Reflection:-Reflection-Interfaces)
     * [Notes](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.3.-Reflection:-Notes)
     * [Adaptive Structures](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.4.-Reflection:-Adaptive-Structures)
   * [RareTs](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.0.-RareTs)
