@@ -7,6 +7,7 @@ General Notes:
 * There is no longer namespaces "ExtendedTypeSupport" and "Reflect", both type support and reflection capabilities are now in the namespace "RareTs", you should no longer need a "using namespace" anywhere, and seldom prefer using X statements.
 * What was before referred to as "Fields" are now called "Members"
 * The "simple flavor" of fields was removed entirely, while array-accessible field reflection was part of the original intent of the library, most everything doable with arrays was nigh useless, the actual types and actual values are required to do interesting things, and disparate types cannot go in arrays without type erasure/multiple hits to runtime performance.
+* While a T::Class nested structure still exists, it's heavily minimized/no longer meant to be used directly, see some of the alternatives below.
 
 Specific Changes:
 * Replace T::Class::ForEachField or T::Class::FieldAt (or class_t<T>::ForEachField) and similar methods with RareTs\<T\>::Members::forEach or RareTs\<T\>::Members::at
