@@ -1,6 +1,6 @@
 A lot has changed going into RareCpp 2.0.0, so if you have code already using RareCpp you may need to make a number of changes, many of which I'll enumerate here.
 
-If you're not ready for this upgrade you can still use the old version found [here](https://github.com/TheNitesWhoSay/RareCpp/releases/tag/1.2.0); note that in addition to the many new capabilities, RareCpp 2.0.0 boasts faster compile times and ~the same runtimes for the capabilities (as well as the capacity to get better runtimes for similar activities by using packs/folds, excluding values from field/member iteration, performing more operations at compile time, etc).
+If you're not ready for this upgrade you can still use the old version found [here](https://github.com/TheNitesWhoSay/RareCpp/releases/tag/1.2.0); note that in addition to the many new capabilities, RareCpp 2.0.0 boasts faster compile times and ~the same runtimes for the same operations (per -O2 testing), as well as the capacity to get better runtimes for similar activities by using packs/folds, excluding values from field/member iteration, performing more operations at compile time, etc.
 
 General Notes:
 * All source filenames in RareCpp are now lowercase'd with underscores, and you'll find the library files in the "include/rarecpp" folder, not in RareCppLib.
