@@ -15,6 +15,7 @@
     * [Reflection Interfaces](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.2.-Reflection:-Reflection-Interfaces)
     * [Notes](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.3.-Reflection:-Notes)
     * [Adaptive Structures](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.4.-Reflection:-Adaptive-Structures)
+    * [Aggregate Reflection](https://github.com/TheNitesWhoSay/RareCpp/wiki/2.5.-Reflection:-Aggregates)
   * [RareTs](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.0.-RareTs)
     * [Generic Macros](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.1.-RareTs:-Generic-Macros)
     * [ExtendedTypeSupport](https://github.com/TheNitesWhoSay/RareCpp/wiki/3.2.-RareTs:-ExtendedTypeSupport)
